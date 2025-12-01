@@ -1,0 +1,45 @@
+[
+{
+    "nome": "Porcentagem",
+    "descricao": "O conceito Porcentagem é aplicado em muitas situações do cotidiano, como em transações bancárias, situações de compra, dados em gráficos e notícias.",
+    "link": "https://www.todamateria.com.br/porcentagem/",
+    "arquivo": "Porcentagem_enem_2025.pdf",
+    "imagem": "Juros.png"
+},
+{
+    "nome": "Juros",
+    "descricao": "Juro é toda compensação que se paga, em dinheiro, por uma quantia que se tomou emprestado ou que se recebe por uma quantia que se emprestou.",
+    "link": "https://educador.brasilescola.uol.com.br/estrategias-ensino/conceitos-basicos-sobre-juros.htm",
+    "arquivo": "Juros.pdf",
+    "imagem": "Porcentagem.png"
+},
+{
+    "nome": "Probabilidade",
+    "descricao": "Probabilidade é a chance de obter determinado resultado em um experimento. Fundamentos probabilísticos são utilizados na análise de experimentos e situações aleatórias e podem contribuir para tomadas de decisões em diferentes contextos.",
+    "link": "https://brasilescola.uol.com.br/matematica/probabilidade.htm",
+    "arquivo": "Probabilidade_enem_2025.pdf",
+    "imagem": "Probabilidade.png"
+},
+{
+    "nome": "Probabilidade - eventos independentes",
+    "descricao": "Em um experimento aleatório, dois ou mais eventos são denominados eventos independentes quando a probabilidade de ocorrer um deles não depende do fato de os outros eventos terem ocorrido ou não.",
+    "link": "https://brasilescola.uol.com.br/matematica/eventos-independentes.htm",
+    "arquivo": "Probabilidade_eventos_independentes.pdf",
+    "imagem": "Prob.png"
+},
+{
+    "nome": "Probabilidade - eventos dependentes",
+    "descricao": "A probabilidade condicional considera que, ocorrido um evento, este influencia a ocorrência do outro, ou seja, são eventos dependentes.",
+    "link": "https://www.todamateria.com.br/probabilidade-condicional/",
+    "arquivo": "Probabilidade_condicional.pdf",
+    "imagem": "Evento.png"
+},
+{
+    "nome": "Estatística",
+    "descricao": "Estatística é uma ciência que estuda a coleta, a organização, a análise e registro de dados por amostras.",
+    "link": "https://www.todamateria.com.br/estatistica-conceito-fases-metodo/",
+    "arquivo": "Estatistica_enem_2025.pdf",
+    "imagem": "Estatistica.png"
+
+}
+]
